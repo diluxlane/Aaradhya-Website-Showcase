@@ -1,6 +1,6 @@
 # AARADHYA — Woven in Divinity
 
-A cinematic saree editorial website. Concept project adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
+A cinematic saree editorial website, adapted by Zyberlane. Inspired by Gireesh Kumar Reddy.
 
 **Live demo:** https://aaradhya-website-zyberlane.vercel.app
 
